@@ -1,0 +1,52 @@
+*{
+  box-sizing: border-box;
+  font-family: cursive;
+}
+
+.main{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card{
+  padding: 1rem;
+  border-radius: 14px;
+  background-color: #333;
+  width: 22rem;
+}
+
+.image{
+  height: 16rem;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 7px;
+}
+
+.image img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.lower{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+.lower span{
+ cursor: pointer;
+
+}
+button{
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
